@@ -1,4 +1,16 @@
-# Getting Started with Create React App
+# React Learning Project
+
+A React learning project with custom components and core concepts. This project demonstrates various React fundamentals including components, props, state management, and more.
+
+## Project Features
+
+- **Custom Components**: WelcomeCard, CoreConcept, GenRandomInt
+- **Props Usage**: Dynamic data passing between components
+- **State Management**: Interactive random number generator
+- **Data Integration**: Core React concepts from external data file
+- **Responsive Design**: Modern UI with hover effects and animations
+
+## Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
